@@ -5,23 +5,23 @@ computer and work without an account. Every app is written in Rust, including th
 
 | App | What it is |
 |---|---|
-| [Local Word](https://github.com/Anon5T4R/local-office) | word processor (`.docx`, `.odt`) |
-| [Local Sheets](https://github.com/Anon5T4R/local-sheets) | spreadsheets (`.xlsx`, `.ods`, `.csv`) |
-| [Local Slides](https://github.com/Anon5T4R/local-slides) | presentations (`.pptx`) |
-| [Local PDF](https://github.com/Anon5T4R/local-pdf) | PDF reader and editor |
-| [Local Keys](https://github.com/Anon5T4R/Local-Keys) | password manager, desktop and Android |
-| [Local Image](https://github.com/Anon5T4R/Local-Image) | image viewer |
-| [Local Photo](https://github.com/Anon5T4R/Local-Photo) | RAW photo editor and library |
-| [Local Paint](https://github.com/Anon5T4R/Local-Paint) | raster image editor |
-| [Local Vector](https://github.com/Anon5T4R/Local-Vector) | vector graphics editor |
-| [Local Player](https://github.com/Anon5T4R/Local-Player) | video and audio player |
-| [Local Notebook](https://github.com/Anon5T4R/Local-Obsidian) | Markdown notes over a folder of files, desktop and Android |
-| [Local Mind](https://github.com/Anon5T4R/Local-Mind) | mind maps |
-| [Local Utils](https://github.com/Anon5T4R/Local-Utils) | small everyday tools |
+| [Local Writer](https://github.com/Styx-Studios/Local-Writer) | word processor (`.docx`, `.odt`) |
+| [Local Sheets](https://github.com/Styx-Studios/Local-Sheets) | spreadsheets (`.xlsx`, `.ods`, `.csv`) |
+| [Local Slides](https://github.com/Styx-Studios/Local-Slides) | presentations (`.pptx`) |
+| [Local PDF](https://github.com/Styx-Studios/Local-PDF) | PDF reader and editor |
+| [Local Keys](https://github.com/Styx-Studios/Local-Keys) | password manager, desktop and Android |
+| [Local Image](https://github.com/Styx-Studios/Local-Image) | image viewer |
+| [Local Photo](https://github.com/Styx-Studios/Local-Photo) | RAW photo editor and library |
+| [Local Raster](https://github.com/Styx-Studios/Local-Raster) | raster image editor |
+| [Local Vector](https://github.com/Styx-Studios/Local-Vector) | vector graphics editor |
+| [Local Player](https://github.com/Styx-Studios/Local-Player) | video and audio player |
+| [Local Notebook](https://github.com/Styx-Studios/Local-Notebook) | Markdown notes over a folder of files, desktop and Android |
+| [Local Mind](https://github.com/Styx-Studios/Local-Mindmap) | mind maps |
+| [Local Utils](https://github.com/Styx-Studios/Local-Utils) | small everyday tools |
 
 Each app's README says what it does and where it comes from; its `ROADMAP.md` says honestly what
-works, what is weak and what is planned. The repositories move to this organization as each app
-reaches 1.0; new apps start here.
+works, what is weak and what is planned. All of them live in this
+organization.
 
 ## How we make the Local apps
 
