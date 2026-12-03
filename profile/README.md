@@ -15,6 +15,7 @@ computer and work without an account. Every app is written in Rust, including th
 | [Local Raster](https://github.com/Styx-Studios/Local-Raster) | raster image editor |
 | [Local Vector](https://github.com/Styx-Studios/Local-Vector) | vector graphics editor |
 | [Local Player](https://github.com/Styx-Studios/Local-Player) | video and audio player |
+| [Local Sound](https://github.com/Styx-Studios/Local-Sound) | multitrack audio workstation: mixer, MIDI and score |
 | [Local Notebook](https://github.com/Styx-Studios/Local-Notebook) | Markdown notes over a folder of files, desktop and Android |
 | [Local Mind](https://github.com/Styx-Studios/Local-Mindmap) | mind maps |
 | [Local Utils](https://github.com/Styx-Studios/Local-Utils) | small everyday tools |
@@ -43,10 +44,8 @@ These decisions hold for every app.
   and every app's inventory is kept in one place. No git dependencies, no pre-built binaries.
   `cargo-deny` checks advisories, licenses and bans on every build.
 - **Releases are reproducible from a tag.** GitHub Actions builds every release from a tagged commit
-  with locked dependencies, on Windows and Linux, and signs every file with
-  [minisign](https://jedisct1.github.io/minisign/) (one key for all apps:
-  `RWTqN+hTTCFbDCGCA1cEJRLp2FSluxIUiJfqdoAYwkwNNVH5MTYH8qSN`). The in-app updater checks that
-  signature.
+  with locked dependencies, on Windows and Linux, and publishes a SHA-256 checksum for every file. The in-app
+  updater refuses a download whose checksum doesn't match, or that has none.
 - **AI is optional and yours.** No model or key ships with the apps. You bring a provider, in the
   cloud or local (llama.cpp, Ollama); the app sends only what you ask it to.
 - **Agents can use the apps.** Every app exposes its commands over MCP, so an AI agent can operate it
