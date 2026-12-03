@@ -18,6 +18,7 @@ computer and work without an account. Every app is written in Rust, including th
 | [Local Sound](https://github.com/Styx-Studios/Local-Sound) | multitrack audio workstation: mixer, MIDI and score |
 | [Local Notebook](https://github.com/Styx-Studios/Local-Notebook) | Markdown notes over a folder of files, desktop and Android |
 | [Local Mind](https://github.com/Styx-Studios/Local-Mindmap) | mind maps |
+| [Local Agenda](https://github.com/Styx-Studios/Local-Agenda) | calendar, tasks and reminders, desktop and Android |
 | [Local Utils](https://github.com/Styx-Studios/Local-Utils) | small everyday tools |
 
 Each app's README says what it does and where it comes from; its `ROADMAP.md` says honestly what
