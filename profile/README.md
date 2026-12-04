@@ -57,7 +57,7 @@ These decisions hold for every app.
 
 ## Made with AI agents
 
-Most of the code in these apps is written by AI coding agents (Claude Code and OpenCode), working
+Most of the code in these apps is written by AI coding agents, working
 from written plans and reviewed by the maintainer, who decides what gets built and how. Every change
 has to pass the same local checks (format, lints, tests, layer rules, license audit) and the CI on
 Windows and Linux before it is released. We say this so you can judge the code with that in mind.
